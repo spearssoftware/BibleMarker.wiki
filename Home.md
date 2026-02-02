@@ -4,7 +4,7 @@ Welcome to the **BibleMarker** wiki—your guide to getting started and using th
 
 ## What is BibleMarker?
 
-BibleMarker is a cross-platform Bible study application for deep text study. Mark, annotate, and analyze Scripture with powerful study tools. All data is stored locally (no cloud required), and you can use it as a [web app](https://biblemarker.app), a desktop app (macOS, Windows, Linux), or install it as a PWA.
+BibleMarker is a cross-platform **desktop** Bible study application for deep text study. Mark, annotate, and analyze Scripture with powerful study tools. All data is stored locally (no cloud required). It is distributed as a desktop app only (macOS, Windows, Linux)—no web or PWA version at this time.
 
 ---
 
@@ -25,13 +25,13 @@ BibleMarker is a cross-platform Bible study application for deep text study. Mar
 | Page | Description |
 |------|-------------|
 | **[API Keys and Configuration](API-Keys-and-Configuration)** | Optional Bible API keys (Biblia, ESV), self-hosting getBible |
-| **[Building from Source](Building-from-Source)** | Clone, build, and run the desktop or web app from source |
+| **[Building from Source](Building-from-Source)** | Clone, build, and run the desktop app from source |
 
 ---
 
 ## Quick Links
 
-- **Website:** [biblemarker.app](https://biblemarker.app)
+- **Site:** [biblemarker.app](https://biblemarker.app)
 - **Releases:** [GitHub Releases](https://github.com/spearssoftware/BibleMarker/releases)
 - **Repository:** [github.com/spearssoftware/BibleMarker](https://github.com/spearssoftware/BibleMarker)
 - **In-app help:** Open **Settings → Help** for Getting Started and Keyboard Shortcuts

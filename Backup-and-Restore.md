@@ -6,8 +6,8 @@ Your study data (highlights, keywords, notes, observations, lists, interpretatio
 
 ## Why back up?
 
-- **Safety** — Recover after a browser clear, new device, or reinstall.
-- **Portability** — Move your data to another computer or browser.
+- **Safety** — Recover after a reinstall, new device, or data loss.
+- **Portability** — Move your data to another computer.
 - **Sync** — Save backup files to a folder that syncs (e.g. iCloud Drive, Google Drive, Dropbox) so you have copies elsewhere.
 
 ---
@@ -53,15 +53,14 @@ Besides the full JSON backup, you can **export study notes** as a formatted docu
 
 ## Where data lives
 
-- **Web / PWA:** In the browser’s IndexedDB (per origin). Clearing site data or uninstalling the PWA can remove it—hence backups matter.
-- **Desktop (Tauri):** Same logical structure (IndexedDB), but the app may store it in an app-specific directory; see the app or **[Building from-Source](Building-from-Source)** docs for details.
+Data is stored locally by the desktop app (IndexedDB in the app's data directory). Clearing app data or uninstalling can remove it—hence backups matter. See **[Building from Source](Building-from-Source)** or platform docs for where the app stores data on your OS.
 
 ---
 
 ## Best practices
 
 1. **Export a backup** after major study work or periodically (e.g. monthly).
-2. **Save backups** to a synced folder (iCloud, Google Drive, etc.) so they’re not only on one device.
+2. **Save backups** to a synced folder (iCloud, Google Drive, etc.) so they're not only on one device.
 3. **Keep a few versions** (e.g. last 3–5 backups) in case you need to go back.
 4. Before **restoring**, export the current state if you might want it later.
 

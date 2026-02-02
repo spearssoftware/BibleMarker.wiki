@@ -1,6 +1,6 @@
 # Building from Source
 
-This page describes how to clone, build, and run BibleMarker from source—either the **web app** or the **desktop app** (Tauri).
+This page describes how to clone, build, and run BibleMarker from source. BibleMarker is a **desktop app** (Tauri); the frontend is built with Vite and runs inside the desktop shell.
 
 ---
 
@@ -9,7 +9,7 @@ This page describes how to clone, build, and run BibleMarker from source—eithe
 - **Node.js** (LTS recommended)
 - **pnpm** — Enable with:  
   `corepack enable` then `corepack prepare pnpm@latest --activate`
-- **Desktop only:** **Rust** ([rustup](https://rustup.rs)) and platform dev tools:
+- **Rust** ([rustup](https://rustup.rs)) and platform dev tools:
   - **macOS:** Xcode Command Line Tools (`xcode-select --install`)
   - **Windows/Linux:** See [Tauri prerequisites](https://tauri.app/start/prerequisites)
 
@@ -25,22 +25,11 @@ pnpm install
 
 ---
 
-## Web app
-
-- **Development:**  
-  `pnpm dev`  
-  Open the URL shown in the terminal (e.g. http://localhost:5173).
-
-- **Production build:**  
-  `pnpm build`  
-  Output is in `dist/`. Serve with any static host or `pnpm preview` to test.
-
----
-
 ## Desktop app (Tauri)
 
 - **Development (with hot reload):**  
-  `pnpm tauri:dev`
+  `pnpm tauri:dev`  
+  This starts the Vite dev server and the Tauri window; frontend changes hot-reload.
 
 - **Production build:**  
   `pnpm tauri:build`  
