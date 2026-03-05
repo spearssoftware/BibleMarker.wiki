@@ -6,7 +6,7 @@ This page walks you through installing BibleMarker and doing your first steps: c
 
 ## Installation
 
-Pre-built **desktop** apps for **macOS**, **Windows**, and **Linux** are on [GitHub Releases](https://github.com/spearssoftware/BibleMarker/releases). Download the right file for your OS and install as usual.
+Pre-built apps for **macOS**, **Windows**, **Linux**, and **iOS** are on [GitHub Releases](https://github.com/spearssoftware/BibleMarker/releases). Download the right file for your OS and install as usual.
 
 - **macOS:** If you see *"BibleMarker is damaged and can't be opened"*, the app is not damaged—Gatekeeper is blocking unsigned downloads. **Right-click the app → Open → Open** in the dialog. Or in Terminal: `xattr -cr /Applications/BibleMarker.app` (adjust path if needed).
 - **Windows:** SmartScreen may warn for unsigned downloads. Click **More info** → **Run anyway**.

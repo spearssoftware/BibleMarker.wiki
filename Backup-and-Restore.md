@@ -1,6 +1,6 @@
 # Backup and Restore
 
-Your study data (highlights, keywords, notes, observations, lists, interpretation and application worksheets) is stored **locally** in the app (IndexedDB). This page explains how to back up and restore that data.
+Your study data (highlights, keywords, notes, observations, lists, interpretation and application worksheets) is stored **locally** in a SQLite database on your device. This page explains how to back up, restore, and optionally sync that data.
 
 ---
 
@@ -51,9 +51,19 @@ Besides the full JSON backup, you can **export study notes** as a formatted docu
 
 ---
 
+## iCloud Sync (macOS / iOS)
+
+On **macOS and iOS**, BibleMarker can sync your study data between devices using iCloud Documents via a journal-based sync engine. Changes are written as small journal files to a sync folder in iCloud Drive; the other device applies them when it opens the app.
+
+- Enable sync in **Settings → Sync**.
+- The SQLite database itself is never placed in iCloud—only the journal change files are synced, keeping the database safe from concurrent cloud writes.
+- See **[Sync](Sync)** for setup details and conflict resolution notes.
+
+---
+
 ## Where data lives
 
-Data is stored locally by the desktop app (IndexedDB in the app's data directory). Clearing app data or uninstalling can remove it—hence backups matter. See **[Building from Source](Building-from-Source)** or platform docs for where the app stores data on your OS.
+Data is stored locally in a SQLite file in the app's data directory (`biblemarker.db`). Clearing app data or uninstalling can remove it—hence backups matter.
 
 ---
 

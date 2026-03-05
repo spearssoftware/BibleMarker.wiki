@@ -27,13 +27,28 @@ pnpm install
 
 ## Desktop app (Tauri)
 
-- **Development (with hot reload):**  
-  `pnpm tauri:dev`  
+- **Development (with hot reload):**
+  `pnpm run tauri:dev`
   This starts the Vite dev server and the Tauri window; frontend changes hot-reload.
+  **Note:** Always use `pnpm run tauri:dev` (not bare `pnpm tauri dev`), as the script sets required environment variables.
 
-- **Production build:**  
-  `pnpm tauri:build`  
+- **Production build:**
+  `pnpm run tauri:build`
   Installers and binaries are under `src-tauri/target/release/bundle/` (e.g. `.app` on macOS, `.exe` on Windows).
+
+---
+
+## iOS app (Tauri + Xcode)
+
+iOS builds require macOS with Xcode installed and an Apple Developer account.
+
+- **Development (iOS Simulator):**
+  `pnpm run ios:dev`
+
+- **Production build:**
+  `pnpm run ios:build`
+
+See [Tauri iOS prerequisites](https://tauri.app/start/prerequisites) for full setup instructions.
 
 ---
 

@@ -1,13 +1,33 @@
 # API Keys and Configuration
 
-BibleMarker works **without any API keys** using the free **getBible** service. To use more translations (e.g. NASB, ESV, NIV, NKJV), you can add optional API keys. You can also self-host getBible data for full offline control.
+BibleMarker supports several Bible text providers. Two work without any API key, so the app is immediately usable out of the box.
 
 ---
 
-## Using the app without API keys
+## Bible providers at a glance
 
-- **getBible** is enabled by default and requires no key.
-- Many translations are available (KJV, WEB, ASV, Darby, YLT, etc.). Pick a translation from the navigation bar; the app fetches text from the public getBible API.
+| Provider | Key Required | Notes |
+|----------|-------------|-------|
+| **getBible** | No | Default; many translations (KJV, WEB, ASV, YLT, Darby, etc.) |
+| **BibleGateway** | No | Web scraper; access to many popular translations |
+| **Biblia** | Yes | NASB, ESV, NIV, NKJV, and more; 5,000 calls/day free |
+| **ESV API** | Yes | ESV (Crossway); free tier available |
+| **SWORD modules** | No | Local Z-Text files on device; fully offline |
+
+---
+
+## No-key providers
+
+### getBible
+
+- **getBible** is enabled by default.
+- Pick a translation from the navigation bar; the app fetches from the public getBible API.
+- Previously fetched chapters are cached locally for offline reading.
+
+### BibleGateway
+
+- Enabled alongside or instead of getBible—no registration required.
+- Uses a web scraper to retrieve text; requires an internet connection per fetch (no separate API key or account).
 
 ---
 
@@ -17,7 +37,7 @@ BibleMarker works **without any API keys** using the free **getBible** service. 
 
 1. Sign up at [biblia.com/api](https://biblia.com/api).
 2. Free tier: 5,000 calls/day.
-3. In BibleMarker: **Settings → Bible → API Configuration** (or equivalent), then add your Biblia API key.
+3. In BibleMarker: **Settings → Bible → API Configuration**, then add your Biblia API key.
 
 ---
 
@@ -28,6 +48,12 @@ BibleMarker works **without any API keys** using the free **getBible** service. 
 1. Register at [api.esv.org](https://api.esv.org).
 2. Free tier available.
 3. In BibleMarker: **Settings → Bible → API Configuration**, then add your ESV API key.
+
+---
+
+## SWORD modules (local)
+
+SWORD is a local, fully offline option. You provide Z-Text format Bible module files (from the SWORD project or compatible tools) and the app reads them directly—no network calls or API key needed. Configure the module path in **Settings → Bible**.
 
 ---
 
