@@ -20,11 +20,11 @@ Quick reference for BibleMarker keyboard shortcuts. Shortcuts are disabled while
 
 | Key | Panel |
 |-----|--------|
-| **1** | Annotate (colors, marking tools) |
-| **2** | Legend (highlight legend) |
-| **3** | Key Words |
-| **4** | Study Tools (observation, interpretation, application, lists) |
-| **5** | Settings |
+| **1** | Mark (keywords and marking tools) |
+| **2** | Observe (lists, 5 W's & H, contrasts, time, places, people) |
+| **3** | Analyze (chapter, overview, timeline, themes, interpretation, application) |
+
+Settings is always accessible via the **⚙️** button in the toolbar.
 
 ---
 

@@ -16,7 +16,7 @@ Pre-built apps for **macOS**, **Windows**, **Linux**, and **iOS** are on [GitHub
 ## First run
 
 1. **Open the app** (desktop).
-2. **Pick a translation** in the navigation bar (e.g. KJV, WEB, NASB). The app works without API keys using the free getBible service.
+2. **Pick a translation** in the navigation bar. NASB 2020 is bundled and works offline out of the box. Additional translations (ESV, other SWORD modules) can be added in **Settings → Bible**.
 3. **Choose a book and chapter** from the dropdowns.
 4. **Read:** Use the arrow keys or **J** / **K** to move between chapters.
 
@@ -24,17 +24,14 @@ Pre-built apps for **macOS**, **Windows**, **Linux**, and **iOS** are on [GitHub
 
 ## Toolbar (quick access)
 
-The main toolbar gives fast access to:
+The bottom toolbar gives fast access to core features. Press number keys **1**–**3**, or tap the gear icon:
 
 | Key | Panel | What it does |
 |-----|--------|----------------|
-| **1** | Annotate | Colors and marking tools for highlighting text |
-| **2** | Legend | View and manage your highlight legend |
-| **3** | Key Words | Define and manage keywords (auto-highlight across translations) |
-| **4** | Study Tools | Observation tools, interpretation/application worksheets, lists |
-| **5** | Settings | Bible API, backup, theme, help, about |
-
-You can also open these from the **⋮** (more) menu in the navigation bar.
+| **1** | Mark | Define and manage keywords (color + symbol); apply markings to selected text |
+| **2** | Observe | Record observations: lists, 5 W's & H, contrasts, time expressions, places, people |
+| **3** | Analyze | Summaries and worksheets: chapter at a glance, book overview, timeline, places map, themes, interpretation, application, conclusions |
+| **⚙️** | Settings | Appearance, Bible modules, backup/restore, studies, and help |
 
 ---
 
@@ -42,6 +39,7 @@ You can also open these from the **⋮** (more) menu in the navigation bar.
 
 - **[Highlights and Keywords](Highlights-and-Keywords)** — Mark text and set up keywords.
 - **[Inductive Study Tools](Inductive-Study-Tools)** — Use observation, interpretation, and application tools.
+- **[Bible Translations and Modules](API-Keys-and-Configuration)** — Add more translations or an ESV API key.
 - **Settings → Help → Getting Started** — Same overview inside the app.
 
 For building from source, see **[Building from Source](Building-from-Source)**.

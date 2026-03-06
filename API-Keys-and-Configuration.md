@@ -1,80 +1,59 @@
-# API Keys and Configuration
+# Bible Translations and Modules
 
-BibleMarker supports several Bible text providers. Two work without any API key, so the app is immediately usable out of the box.
-
----
-
-## Bible providers at a glance
-
-| Provider | Key Required | Notes |
-|----------|-------------|-------|
-| **getBible** | No | Default; many translations (KJV, WEB, ASV, YLT, Darby, etc.) |
-| **BibleGateway** | No | Web scraper; access to many popular translations |
-| **Biblia** | Yes | NASB, ESV, NIV, NKJV, and more; 5,000 calls/day free |
-| **ESV API** | Yes | ESV (Crossway); free tier available |
-| **SWORD modules** | No | Local Z-Text files on device; fully offline |
+BibleMarker uses local SWORD modules for offline Bible text. NASB 2020 is bundled with the app and works immediately—no account or internet connection required. Additional translations can be downloaded or unlocked with an API key.
 
 ---
 
-## No-key providers
+## Bundled translation
 
-### getBible
-
-- **getBible** is enabled by default.
-- Pick a translation from the navigation bar; the app fetches from the public getBible API.
-- Previously fetched chapters are cached locally for offline reading.
-
-### BibleGateway
-
-- Enabled alongside or instead of getBible—no registration required.
-- Uses a web scraper to retrieve text; requires an internet connection per fetch (no separate API key or account).
+| Translation | Key Required | Notes |
+|-------------|-------------|-------|
+| **NASB 2020** | No | Bundled with the app; fully offline |
 
 ---
 
-## Optional: Biblia API
+## Downloadable SWORD modules
 
-**Biblia** gives access to NASB, ESV, NIV, NKJV, and more.
+Additional translations are available as downloadable SWORD modules. These are stored locally on your device and work offline once downloaded.
 
-1. Sign up at [biblia.com/api](https://biblia.com/api).
-2. Free tier: 5,000 calls/day.
-3. In BibleMarker: **Settings → Bible → API Configuration**, then add your Biblia API key.
+In BibleMarker: **Settings → Bible → Manage Modules** to browse and download available modules.
+
+Some modules are free; others (like NASB 1995) require a license. The app notes which modules require a separate download or purchase.
 
 ---
 
 ## Optional: ESV API
 
-**ESV API** (Crossway) provides the ESV translation.
+**ESV** (English Standard Version) is available via the Crossway ESV API.
 
-1. Register at [api.esv.org](https://api.esv.org).
-2. Free tier available.
-3. In BibleMarker: **Settings → Bible → API Configuration**, then add your ESV API key.
+1. Register at [api.esv.org](https://api.esv.org) and get a free API key.
+2. In BibleMarker: **Settings → Bible**, enter your ESV API key.
 
----
+The ESV API requires an internet connection per fetch; chapters are not cached locally.
 
-## SWORD modules (local)
-
-SWORD is a local, fully offline option. You provide Z-Text format Bible module files (from the SWORD project or compatible tools) and the app reads them directly—no network calls or API key needed. Configure the module path in **Settings → Bible**.
+> **Note:** ESV API use is subject to [Crossway's noncommercial use terms](https://api.esv.org/docs/terms-of-service/).
 
 ---
 
-## Self-hosting getBible (advanced)
+## Strong's numbers
 
-For full control, privacy, or offline use, you can **self-host** getBible Bible data and point the app at your own server.
+When reading a SWORD module that includes Strong's data (e.g., NASB 2020), you can tap or select any word to see its **Strong's number**. A lookup button appears in the selection menu—tap it to view:
 
-- The getBible project is open source (GPL-3.0). Data can be served from the [getBible v2](https://github.com/getbible/v2) repository.
-- Options include:
-  - **Static file server** — Serve the JSON files with any HTTP server (e.g. Python `http.server`, Node `http-server`, nginx) with CORS enabled.
-  - **Custom backend** — Build a small server that implements the same URL structure as getBible.
-  - **Docker** — Run nginx (or similar) in a container serving the v2 data.
+- The original Hebrew or Greek word
+- Transliteration and pronunciation
+- Definition from the public-domain Strong's dictionary
 
-Detailed steps, URL patterns, and CORS notes are in the repo: **[docs/GETBIBLE_SELF_HOSTING.md](../docs/GETBIBLE_SELF_HOSTING.md)**. After your server is running, configure the app (e.g. in settings or environment) to use your base URL instead of the public getBible API.
+Strong's lookup works offline (the dictionaries are bundled with the app). Not all SWORD modules include Strong's tagging.
 
 ---
 
-## Where to set keys and URLs
+## Where to configure
 
-- **Inside the app:** **Settings → Bible** (or **API Configuration**). Enter provider (Biblia, ESV, getBible) and key or base URL as prompted.
-- **Self-hosted getBible:** Use the same settings area to set the getBible base URL when you run your own instance.
+All Bible settings are in **Settings → Bible** (tap the ⚙️ icon in the toolbar):
+
+- Switch your active translation
+- Download or remove SWORD modules
+- Enter your ESV API key
 
 ---
 

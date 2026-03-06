@@ -1,84 +1,68 @@
 # Inductive Study Tools
 
-BibleMarker supports the **Inductive Bible Study** approach: observation, interpretation, and application. This page describes the observation tools, interpretation and application worksheets, and lists.
+BibleMarker supports the **Inductive Bible Study** approach: observation, interpretation, and application. Tools are split between two panels—**Observe** (recording raw observations) and **Analyze** (summaries and worksheets).
 
 ---
 
-## Study Tools panel
+## Observe panel (toolbar key 2)
 
-Open **Study Tools** with toolbar key **4**. From here you can access:
+Use **Observe** to collect what the text *says* during the observation phase. Tabs:
 
-- **Observation** tools (places, people, times, contrasts, conclusions, 5 W’s and H, themes)
-- **Interpretation** worksheet
-- **Application** worksheet
-- **Lists** (custom lists for any concept)
-
----
-
-## Observation tools
-
-Use these to collect what the text *says* (observation), before moving to what it *means* (interpretation) and how to *apply* it.
-
-| Tool | Purpose |
-|------|--------|
+| Tab | Purpose |
+|-----|--------|
+| **Lists** | Custom observation lists tied to a keyword (e.g., "What I learn about God") |
+| **5 W's & H** | Who, What, When, Where, Why, How |
+| **Contrasts** | Note contrasts (e.g. light vs. dark, before vs. after) |
+| **Time** | Track time expressions (days, years, "then", "after") |
 | **Places** | Track locations mentioned in the passage |
 | **People** | Track people and groups |
-| **Times** | Track time expressions (days, years, “then”, “after”) |
-| **Contrasts** | Note contrasts (e.g. light vs. dark, before vs. after) |
-| **Conclusions** | Mark conclusions, results, or “therefore” statements |
-| **5 W’s and H** | Who, What, When, Where, Why, How |
-| **Themes** | Track recurring themes across the passage or book |
 
-You can **add entries** from the Observation panel, or **add the current selection to a list** from the text selection menu (“Add to list”). Entries are tied to verse references so you can see where each observation comes from.
+You can **add entries** directly in each tab, or use **"Add to List"** from the text selection menu to capture selected text into an observation list. Entries are tied to verse references.
+
+---
+
+## Analyze panel (toolbar key 3)
+
+Use **Analyze** for summaries, structured worksheets, and cross-chapter views. Tabs:
+
+| Tab | Purpose |
+|-----|--------|
+| **Chapter** | Chapter at a glance — your markings and observations for the current chapter |
+| **Overview** | Book overview — high-level view across all chapters |
+| **Timeline** | Visual timeline of time expressions across the book |
+| **Places** | Interactive map of places mentioned in the passage |
+| **Themes** | Track recurring themes across the passage or book |
+| **Interpret** | Interpretation worksheet — what the text *means* |
+| **Apply** | Application worksheet — how you will *respond* |
+| **Conclusions** | Record conclusions and "therefore" statements |
 
 ---
 
 ## Interpretation worksheet
 
-The **Interpretation** worksheet helps you explore *what the text means*:
-
-- Record questions, word studies, context notes, and cross-references.
-- Use it for a single passage or chapter; content is stored per passage.
-
-Open it from **Study Tools → Interpretation**.
+Record questions, word studies, context notes, and cross-references. Stored per passage. Open from **Analyze → Interpret**.
 
 ---
 
 ## Application worksheet
 
-The **Application** worksheet is for *how you will respond* to the text:
-
-- Record personal applications, action steps, and prayers.
-- Stored per passage like the interpretation worksheet.
-
-Open it from **Study Tools → Application**.
+Record personal applications, action steps, and prayers. Stored per passage. Open from **Analyze → Apply**.
 
 ---
 
-## Lists
+## Studies (scoping keywords and lists)
 
-**Lists** are custom buckets for any concept:
+Studies let you group keywords and lists and optionally limit them to specific books. Manage studies in **Settings → Studies**.
 
-- Create lists (e.g. “Questions to research”, “Promises”, “Commands”).
-- Add verses or selections via **Add to list** from the selection menu or from the Lists section in Study Tools.
-- Edit and reorder list items; each item can store the verse reference and your note.
-
-Use lists alongside the built-in observation tools when you want a simple, flexible way to collect verses or phrases.
+- Create a study and assign keywords to it
+- Set **book scope** so a keyword or list only applies to specific books
+- Useful when the same word has different meanings in different books
 
 ---
 
 ## Study export
 
-You can **export study notes** (from Settings or the data/backup area) to get a formatted document (e.g. Markdown) that includes your observations, interpretation, and application content. Useful for printing or sharing outside the app.
-
----
-
-## Summary views
-
-- **Chapter at a glance** — Overview of a chapter’s structure and your markings.
-- **Book overview** — Higher-level view of the book and your study data.
-
-These are available from the Study Tools / summary areas in the app and help you see patterns across chapters and books.
+**Export study notes** from **Settings → Data** to get a formatted Markdown document including your observations, interpretation, and application content. Useful for printing or sharing outside the app.
 
 ---
 
