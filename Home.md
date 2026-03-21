@@ -4,7 +4,7 @@ Welcome to the **BibleMarker** wiki—your guide to getting started and using th
 
 ## What is BibleMarker?
 
-BibleMarker is a cross-platform Bible study application built around the precepts of inductive Bible study—observation, interpretation, and application. Mark, annotate, and analyze Scripture with powerful study tools. All data is stored locally in SQLite—no cloud required for storage. It runs on **macOS**, **Windows**, **Linux**, and **iOS** (no web or PWA version). Study data can optionally sync across macOS and iOS devices via iCloud.
+Bible study built on the precepts of inductive study — observation, interpretation, and application. Mark, annotate, and analyze Scripture with powerful study tools. All data is stored locally in SQLite — no cloud required for storage. It runs on **iOS**, **macOS**, **Windows**, and **Linux**. Study data can optionally sync across macOS and iOS devices via iCloud.
 
 ---
 
