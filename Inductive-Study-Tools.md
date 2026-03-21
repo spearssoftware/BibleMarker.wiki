@@ -14,8 +14,8 @@ Use **Observe** to collect what the text *says* during the observation phase. Ta
 | **5 W's & H** | Who, What, When, Where, Why, How |
 | **Contrasts** | Note contrasts (e.g. light vs. dark, before vs. after) |
 | **Time** | Track time expressions (days, years, "then", "after") |
-| **Places** | Track locations mentioned in the passage |
-| **People** | Track people and groups |
+| **Places** | Track locations mentioned in the passage (optionally scoped to specific books) |
+| **People** | Track people and groups (optionally scoped to specific books) |
 
 You can **add entries** directly in each tab, or use **"Add to List"** from the text selection menu to capture selected text into an observation list. Entries are tied to verse references.
 
@@ -30,7 +30,7 @@ Use **Analyze** for summaries, structured worksheets, and cross-chapter views. T
 | **Chapter** | Chapter at a glance — your markings and observations for the current chapter |
 | **Overview** | Book overview — high-level view across all chapters |
 | **Timeline** | Visual timeline of time expressions across the book |
-| **Places** | Interactive map of places mentioned in the passage |
+| **Places** | Interactive OpenFreeMap map of places mentioned in the passage |
 | **Themes** | Track recurring themes across the passage or book |
 | **Interpret** | Interpretation worksheet — what the text *means* |
 | **Apply** | Application worksheet — how you will *respond* |

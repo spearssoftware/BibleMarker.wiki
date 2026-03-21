@@ -40,9 +40,20 @@ Keywords are reusable “marking presets”: a **name** (e.g. “God”, “love
    - **Name** — The word or phrase to match (e.g. “God”, “Holy Spirit”).
    - **Color** — Highlight color.
    - **Symbol** — Optional symbol shown next to the word.
+   - **Case-sensitive** — Toggle on to match exact casing (e.g. “LORD” won't match “Lord”).
 4. Optionally assign the keyword to a **study** and restrict it to certain books.
 
 Keyword matching is automatic: once saved, matching text in the current (and other visible) translations is highlighted.
+
+### Dismissing auto-matches
+
+Sometimes automatic keyword matching highlights a word you don't want marked (a false positive). You can dismiss individual auto-matches:
+
+1. Tap or click a highlighted auto-match.
+2. Choose **Dismiss** from the context menu.
+3. An **undo toast** appears briefly — tap it if you dismissed by mistake.
+
+Dismissed matches are tracked per keyword. To review or restore them, open the keyword editor and check the **Dismissed matches** list.
 
 ### Managing keywords
 
