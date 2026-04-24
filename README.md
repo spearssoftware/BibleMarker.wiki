@@ -27,6 +27,7 @@ These Markdown files are meant to be **copied into your GitHub wiki**. GitHub wi
    - `Getting-Started.md` → **Getting-Started**
    - `Highlights-and-Keywords.md` → **Highlights-and-Keywords**
    - `Inductive-Study-Tools.md` → **Inductive-Study-Tools**
+   - `Gnosis-and-Reference.md` → **Gnosis-and-Reference**
    - `Backup-and-Restore.md` → **Backup-and-Restore**
    - `Keyboard-Shortcuts.md` → **Keyboard-Shortcuts**
    - `API-Keys-and-Configuration.md` → **API-Keys-and-Configuration**
@@ -67,6 +68,7 @@ git subtree push --prefix=wiki wiki main
 | Getting-Started.md        | Getting-Started             |
 | Highlights-and-Keywords.md| Highlights-and-Keywords     |
 | Inductive-Study-Tools.md  | Inductive-Study-Tools       |
+| Gnosis-and-Reference.md   | Gnosis-and-Reference        |
 | Backup-and-Restore.md     | Backup-and-Restore          |
 | Keyboard-Shortcuts.md     | Keyboard-Shortcuts          |
 | API-Keys-and-Configuration.md | API-Keys-and-Configuration |

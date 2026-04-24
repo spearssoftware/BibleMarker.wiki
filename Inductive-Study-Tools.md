@@ -1,6 +1,6 @@
 # Inductive Study Tools
 
-BibleMarker supports the **Inductive Bible Study** approach: observation, interpretation, and application. Tools are split between two panels—**Observe** (recording raw observations) and **Analyze** (summaries and worksheets).
+BibleMarker supports the **Inductive Bible Study** approach: observation, interpretation, and application. Tools are split between **Observe** (recording raw observations), **Analyze** (summaries and worksheets), and Gnosis-powered reference tools that surface people, places, events, timelines, and cross-references for the passage.
 
 ---
 
@@ -29,12 +29,22 @@ Use **Analyze** for summaries, structured worksheets, and cross-chapter views. T
 |-----|--------|
 | **Chapter** | Chapter at a glance — your markings and observations for the current chapter |
 | **Overview** | Book overview — high-level view across all chapters |
-| **Timeline** | Visual timeline of time expressions across the book |
-| **Places** | Interactive OpenFreeMap map of places mentioned in the passage |
+| **Timeline** | Visual timeline of time expressions across the book, plus Gnosis people and events when date data is available |
+| **Places** | Interactive OpenFreeMap map of places mentioned in the passage, including Gnosis places when available |
 | **Themes** | Track recurring themes across the passage or book |
 | **Interpret** | Interpretation worksheet — what the text *means* |
 | **Apply** | Application worksheet — how you will *respond* |
 | **Conclusions** | Record conclusions and "therefore" statements |
+
+---
+
+## Gnosis-powered reference context
+
+BibleMarker 2.0 uses Gnosis to connect your observations with curated Bible reference data. Depending on the passage, you can see related people, places, events, topics, cross-references, dictionary entries, Strong's data, and Greek/Hebrew lexicon entries.
+
+Your own observations stay separate from Gnosis data, so you can use the reference context without overwriting your study notes.
+
+For more, see **[Gnosis and Reference Tools](Gnosis-and-Reference)**.
 
 ---
 

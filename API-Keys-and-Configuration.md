@@ -1,6 +1,6 @@
 # Bible Translations and Modules
 
-BibleMarker uses local SWORD modules for offline Bible text. NASB 2020 is bundled with the app and works immediately—no account or internet connection required. Additional translations can be downloaded or unlocked with an API key.
+BibleMarker uses local SWORD modules for offline Bible text. NASB 2020 and NASB 1995 are bundled with the app and work immediately—no account or internet connection required. Additional translations can be downloaded or unlocked with an API key.
 
 ---
 
@@ -9,6 +9,7 @@ BibleMarker uses local SWORD modules for offline Bible text. NASB 2020 is bundle
 | Translation | Key Required | Notes |
 |-------------|-------------|-------|
 | **NASB 2020** | No | Bundled with the app; fully offline |
+| **NASB 1995** | No | Bundled with the app; fully offline |
 
 ---
 
@@ -18,7 +19,13 @@ Additional translations are available as downloadable SWORD modules. These are s
 
 In BibleMarker: **Settings → Bible → Manage Modules** to browse and download available modules.
 
-Some modules are free; others (like NASB 1995) require a license. The app notes which modules require a separate download or purchase.
+Some modules are free; the app notes which modules require a separate download or purchase.
+
+---
+
+## Gnosis reference data
+
+BibleMarker 2.0 also includes Gnosis-powered reference tools: people, places, events, cross-references, dictionaries, topics, Strong's entries, and Greek/Hebrew lexicons. See **[Gnosis and Reference Tools](Gnosis-and-Reference)** for details.
 
 ---
 
@@ -41,7 +48,7 @@ When reading a SWORD module that includes Strong's data (e.g., NASB 2020), you c
 
 - The original Hebrew or Greek word
 - Transliteration and pronunciation
-- Definition from the public-domain Strong's dictionary
+- Definition from Strong's and related Gnosis lexicon data when available
 
 Strong's lookup works offline (the dictionaries are bundled with the app). Not all SWORD modules include Strong's tagging.
 

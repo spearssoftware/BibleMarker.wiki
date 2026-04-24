@@ -1,6 +1,6 @@
 # Getting Started
 
-This page walks you through installing BibleMarker and doing your first steps: choosing a translation, reading a chapter, and using the toolbar.
+This page walks you through installing BibleMarker 2.0 and doing your first steps: choosing a translation, reading a chapter, and using the toolbar.
 
 ---
 
@@ -35,10 +35,17 @@ The bottom toolbar gives fast access to core features. Press number keys **1**�
 
 ---
 
+## New in 2.0
+
+BibleMarker 2.0 adds Gnosis-powered reference data throughout the app: people, places, events, timelines, cross-references, dictionaries, topics, Strong's entries, and Greek/Hebrew lexicons. See **[Gnosis and Reference Tools](Gnosis-and-Reference)** for details.
+
+---
+
 ## Next steps
 
 - **[Highlights and Keywords](Highlights-and-Keywords)** — Mark text and set up keywords.
 - **[Inductive Study Tools](Inductive-Study-Tools)** — Use observation, interpretation, and application tools.
+- **[Gnosis and Reference Tools](Gnosis-and-Reference)** — Explore the 2.0 reference dataset and where it appears in the app.
 - **[Bible Translations and Modules](API-Keys-and-Configuration)** — Add more translations or an ESV API key.
 - **Settings → Help → Getting Started** — Same overview inside the app.
 
